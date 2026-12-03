@@ -1,14 +1,40 @@
+# Build output: build-c.cmd's objects, the release staging, and what the IDEs write
 obj/
+dist/
+Win32/
+Win64/
+Debug/
+Release/
 *.exe
+*.dll
+*.bpl
+*.dcp
 *.dcu
 *.o
-*.dll
-__history/
-__recovery/
+*.res
+*.rsm
+*.map
+*.drc
+
+# C++Builder's per-build files (the .cbproj projects)
+*.tds
+*.ilc
+*.ild
+*.ilf
+*.ils
+*.pch
+*.#*
+__astcache/
+
+# The IDEs' per-user and per-session files (.dproj, .cbproj and .groupproj are kept)
 *.local
 *.identcache
-*.res
 *.dsk
 *.stat
 *.tvsconfig
-dist/
+__history/
+__recovery/
+
+# Python (tools/)
+__pycache__/
+*.pyc
